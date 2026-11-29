@@ -1,0 +1,66 @@
+# Pronunciation fixes, applied to the text just before synthesis (the transcript keeps the written form).
+# Check candidates with `python -m genetics_audio terms`, which prints the phonemes Kokoro will speak.
+#
+# [say]      term = respelling the voice reads correctly
+# [phonemes] term = Kokoro phoneme string, for terms no respelling fixes
+#
+# Terms match as whole words and case-sensitively; a lower-case entry also matches capitalised. Plurals and
+# numbered forms need their own entries. A lone capital "A" inside a sentence is read as the letter automatically.
+
+[say]
+"TET" = "Tet"
+"miRNA" = "micro RNA"
+"miRNAs" = "micro RNAs"
+"lncRNA" = "long noncoding RNA"
+"lncRNAs" = "long noncoding RNAs"
+"SNP" = "snip"
+"SNPs" = "snips"
+"deacetylase" = "dee-acetylase"
+"deacetylases" = "dee-acetylases"
+"AMP" = "A.M.P."
+"ATAC-seq" = "attack seek"
+"ChIP-seq" = "chip seek"
+"PIWI" = "pee-wee"
+"UBE3A" = "U B E three A"
+"H2A" = "H-two-A"
+"H2B" = "H-two-B"
+"BAF" = "baff"
+"MeCP2" = "meck pee two"
+"S-adenosylmethionine" = "S-adenosyl methionine"
+"hemimethylated" = "hemi-methylated"
+"aminoacyl-tRNA" = "amino-acyl tRNA"
+"demethylation" = "dee-methylation"
+"demethylated" = "dee-methylated"
+"demethylate" = "dee-methylate"
+"demethylating" = "dee-methylating"
+"demethylase" = "dee-methylase"
+"demethylases" = "dee-methylases"
+"dedifferentiation" = "dee-differentiation"
+"deacetylation" = "dee-acetylation"
+"haploinsufficiency" = "haplo-insufficiency"
+"pangenome" = "pan-genome"
+"lentiviral" = "lenti-viral"
+"methylcytosine" = "methyl cytosine"
+"hydroxymethylcytosine" = "hydroxy-methyl cytosine"
+"Prader-Willi" = "Prahder Willy"
+"5-methylcytosine" = "five-methyl cytosine"
+"5-hydroxymethylcytosine" = "five-hydroxy-methyl cytosine"
+
+[phonemes]
+"Xist" = "ɪɡzˈɪst"
+"GWAS" = "ʤˈiwɑs"
+"ABO" = "ˌAbˌiˈO"
+"AB" = "ˌAbˈi"
+"Nanog" = "nˈænɑɡ"
+"trisomy" = "tɹˈIsOmi"
+"ligase" = "lˈIɡAz"
+"Alu" = "ˈælu"
+"Duchenne" = "duʃˈɛn"
+"Sanger" = "sˈæŋəɹ"
+"Reiji" = "ɹˈAʤi"
+"Tsuneko" = "tsˈunɛkO"
+"Belmonte" = "bɛlmˈɑntA"
+"Izpisua" = "ɪspisˈuə"
+"epigenome" = "ˌɛpɪʤˈinOm"
+"epigenomes" = "ˌɛpɪʤˈinOmz"
+"adeno-associated" = "ˈædᵊnO əsˈOsiˌATᵻd"

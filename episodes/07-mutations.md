@@ -1,0 +1,67 @@
+## What counts as a mutation
+
+If DNA is copied and repaired so carefully, why does any genome differ from any other? Part one of this course described how one genome works: how DNA is built, copied, read into RNA and translated into protein. Part two turns to how genomes come to differ from one another, and how those differences pass from parents to children. The starting point is the mutation, because every inherited difference between two people began as a mutation in one of their ancestors.
+
+A mutation is any change in the sequence of DNA. The change may affect one base or a long stretch of a chromosome. A mutation can be harmful, harmless or occasionally useful, and most are harmless. Once a mutation has been inherited, geneticists usually call it a variant, whether it is rare or common. A mutation is the event of change, and a variant is the difference that the change leaves behind.
+
+Four questions follow. What kinds of mutation are there, what causes them, how do cells repair damage before it becomes a mutation, and what do mutations do?
+
+## The kinds of change
+
+There are three broad kinds of mutation: substitutions, insertions and deletions, and large structural changes.
+
+A substitution is the replacement of one base by another. An adenine becomes a guanine, for example, and the base on the opposite strand changes to match. What a substitution does depends on where it falls. Recall from episode five that the ribosome reads messenger RNA three bases at a time. Each group of three bases is a codon, and each codon specifies one amino acid. Recall also that the genetic code is redundant, so several codons can specify the same amino acid.
+
+That gives three possible outcomes when a substitution falls inside the coding sequence of a gene. In the first outcome, the new codon specifies the same amino acid as the old one. The protein is unchanged, and the change is called a silent mutation. In the second outcome, the new codon specifies a different amino acid. This is called a missense mutation. A missense mutation may do nothing, if the new amino acid is chemically similar to the old one or sits in a part of the protein that tolerates change. A missense mutation may also ruin the protein, if the amino acid sits where the protein folds or where it does its chemistry. In the third outcome, the new codon is a stop codon. This is called a nonsense mutation. The ribosome stops early and the protein is cut short. Cells often detect an mRNA with an early stop codon and destroy it, so a nonsense mutation usually means little or no protein from that copy of the gene.
+
+The second kind of mutation is an insertion or a deletion. An insertion adds one or more bases, and a deletion removes one or more bases. Inside a coding sequence, the exact number of bases matters. If three bases are deleted, one codon is lost. The protein is missing one amino acid and is otherwise the same. If one base is deleted, every codon after that point is read out of step. This is called a frameshift mutation, because the reading frame described in episode five has shifted. Every amino acid after the frameshift is wrong, and a stop codon usually appears soon by chance. A frameshift mutation normally destroys the function of the protein. So insertions and deletions in multiples of three add or remove whole amino acids, and insertions and deletions of any other length cause a frameshift.
+
+The third kind of mutation is a structural change. A stretch of thousands or millions of base pairs can be deleted, duplicated, turned around or moved to another chromosome. When a structural change alters how many copies of a stretch of DNA a person has, it is called a copy-number change. A person may then carry one copy or three copies of a gene instead of the usual two, and for some genes the amount of product matters.
+
+Not all mutations fall in coding sequence. Episode six explained that only about one to one and a half percent of the genome codes for protein. A mutation in regulatory DNA can change how much of a protein is made, or in which cells, without changing the protein itself. A mutation in the large parts of the genome with no known function usually has no detectable effect.
+
+## Where mutations come from
+
+Mutations have two sources. One is mistakes made while copying DNA. The other is chemical damage to DNA that is not repaired correctly.
+
+Episode three described how DNA polymerase, helped by proofreading and mismatch repair, leaves about one error per billion bases copied. A human cell holds about six billion base pairs, so each cell division leaves a few new errors.
+
+Copying is less accurate where a short sequence is repeated many times in a row. The new strand can slip against the template strand, so that a repeat is added or missed. Slippage is a common cause of small insertions and deletions.
+
+The second source is damage. DNA sits in water at body temperature, and it reacts chemically. The most important spontaneous reaction for this course is deamination. Deamination is the loss of a small chemical group, called an amino group, from a base. When cytosine loses its amino group, cytosine becomes uracil. Uracil is the base that RNA uses in place of thymine, and uracil does not belong in DNA. That makes the damage easy to recognise, and an enzyme finds the uracil and removes it.
+
+One version of this reaction has larger consequences. In human DNA, some cytosines carry a small chemical tag called a methyl group, which is one carbon atom with three hydrogen atoms. A cytosine carrying this tag is called a methylated cytosine. When a methylated cytosine loses its amino group, the product is thymine, not uracil. Thymine is a normal DNA base. The cell now has a thymine paired with a guanine, and repair of that mismatch is less reliable than removal of a uracil. If the mismatch is not corrected before the next replication, the cytosine has permanently become a thymine. For this reason methylated cytosines mutate about ten times more often than other bases. Episode nineteen returns to methylated cytosine, because the methyl tag is central to epigenetics.
+
+Damage also comes from outside the cell. Ultraviolet light, the part of sunlight that causes sunburn, makes two neighbouring bases on the same strand bond to each other, most often two thymines. The bonded pair distorts the helix and blocks the polymerase. Some chemicals attach themselves to bases. Several compounds in tobacco smoke do this, and it is a main way that smoking causes lung cancer. Ionising radiation, which includes X-rays and the radiation from radioactive material, can break the backbone. The most dangerous result is a double-strand break, where both strands are cut at the same place and the chromosome is in two pieces.
+
+Anything that causes mutations, such as ultraviolet light or tobacco smoke, is called a mutagen.
+
+## Repair
+
+Damage is not yet a mutation. A typical cell suffers tens of thousands of damaging events every day, and nearly all are repaired before they become permanent. There are four main repair systems.
+
+The first is base excision repair, which handles small damage to a single base, such as the uracil left by deamination. An enzyme recognises the damaged base and cuts it off the backbone. Other enzymes open the backbone at the empty position. A polymerase inserts the correct nucleotide by reading the opposite strand, and ligase seals the backbone.
+
+The second is nucleotide excision repair, which handles bulky damage that distorts the helix. The bonded thymines made by ultraviolet light and the chemical attachments from tobacco smoke are repaired this way. The damaged strand is cut on both sides of the fault, and a stretch of about thirty nucleotides is removed. A polymerase fills the gap from the opposite strand, and ligase seals it. People born without working nucleotide excision repair have a condition called xeroderma pigmentosum. Ordinary sunlight severely damages their skin, and they develop skin cancers from childhood.
+
+The third is mismatch repair, which you met in episode three. Mismatch repair corrects wrongly paired bases and the small loops left by slippage during copying.
+
+These three systems rely on the principle from episode two that each strand specifies the other. As long as one strand is intact, that strand serves as the template for repairing its partner.
+
+A double-strand break is harder, because neither strand is intact at the break. Cells repair a double-strand break in two ways. The first way is end joining. Proteins hold the two broken ends, trim them and join them. End joining is fast and works at any time, but it often loses or adds a few bases at the join, which leaves a small insertion or deletion. The second way is homologous recombination. Homologous recombination uses a second DNA molecule with the same sequence as a template. After a cell has replicated its DNA, each chromosome has an identical copy lying alongside it. The broken ends are trimmed back to single strands. A single strand finds the matching sequence on the intact copy, and a polymerase copies across the gap. Homologous recombination is accurate, but it is available only when the identical copy exists. Both ways of repairing a double-strand break return in episode seventeen, because genome editing works by cutting DNA deliberately and letting these two repair systems act.
+
+## Which cells, and what mutations do
+
+Whether a mutation can be inherited depends on the cell in which it happens. The germline is the line of cells that leads to eggs and sperm. Somatic cells are all the other cells of the body. A germline mutation can pass to a child and will then be in every cell of that child. A somatic mutation passes only to the descendants of that one cell within the body, and never to children.
+
+Sequencing parents and their children shows that each child carries about fifty to seventy new mutations that neither parent has. About four in five come from the father. The number rises with the father's age, by between one and two mutations for each extra year. The mother's age has a smaller effect. The usual explanation is cell division. A woman's eggs are all formed before she is born, whereas sperm are made throughout adult life from cells that keep dividing. Unrepaired damage also contributes, and the balance between copying errors and damage is still being worked out.
+
+Most of those mutations do nothing, because they fall in parts of the genome with no known function. On average only about one falls in protein-coding sequence. A small fraction of mutations are harmful, and a much smaller fraction are useful, which is a subject for episode eleven.
+
+Sickle cell disease shows how much one base can matter. Haemoglobin is the protein that carries oxygen in red blood cells. In the gene for one of haemoglobin's protein chains, a single adenine is replaced by a thymine. This is a missense mutation. The sixth amino acid of the chain changes from glutamic acid, which mixes well with water, to valine, which does not. The change creates a patch on the protein's surface that sticks to other haemoglobin molecules. When haemoglobin gives up its oxygen, the molecules join into long stiff fibres. The fibres bend the red blood cell into a rigid curved shape, the sickle. Rigid cells block small blood vessels and break down early, which causes pain, organ damage and anaemia. The disease appears only in people who inherit the change from both parents, and episode nine explains why.
+
+Somatic mutations accumulate in every tissue throughout life. By old age a typical cell carries from several hundred to a few thousand mutations that were not in the fertilised egg. Most have no effect. Cancer arises from the few that do. Some genes tell a cell when to divide, and other genes hold division back or repair DNA. A mutation that disturbs one of these genes can give a cell a small growth advantage. That cell leaves more descendants, which gives more chances for a second such mutation in the same line of cells. A cancer usually needs several such mutations, typically a handful. This explains why cancer risk rises with age and why mutagens cause cancer. It also explains why inherited faults in repair genes raise cancer risk. Faults in mismatch repair genes cause Lynch syndrome, which raises the risk of bowel cancer. Faults in the genes BRCA1 and BRCA2, whose proteins work in homologous recombination, raise the risk of breast and ovarian cancer.
+
+## Recap
+
+A mutation is any change in DNA sequence: a substitution, an insertion or deletion, or a large structural change. Within a gene, a substitution can be silent, missense or nonsense, and an insertion or deletion that is not a multiple of three causes a frameshift. Mutations come from copying errors and from damage, including deamination, ultraviolet light, chemicals and radiation. Four repair systems remove most damage: base excision repair, nucleotide excision repair, mismatch repair, and double-strand break repair by end joining or homologous recombination. Germline mutations can be inherited, at about fifty to seventy new ones per child, while somatic mutations stay within one body and can add up to cancer. Most mutations have no effect, but a single base change can cause sickle cell disease. The next episode covers how chromosomes are shared out when cells divide, and how meiosis halves and shuffles the genome to make eggs and sperm.
