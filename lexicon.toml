@@ -46,6 +46,21 @@
 "5-methylcytosine" = "five-methyl cytosine"
 "5-hydroxymethylcytosine" = "five-hydroxy-methyl cytosine"
 
+# Words whose sound depends on their grammar, where the voice picks the wrong one. Each entry is a phrase from a
+# script with the word's phonemes given inline. `tools/verify_audio.py` is how these were found.
+"proteins that read genes" = "proteins that [read](/ɹˈid/) genes"
+"read a few codons" = "[read](/ɹˈid/) a few codons"
+"They also read every" = "They also [read](/ɹˈid/) every"
+"and read off the bases" = "and [read](/ɹˈid/) off the bases"
+"Related methods read" = "Related methods [read](/ɹˈid/)"
+"Most read a selected" = "Most [read](/ɹˈid/) a selected"
+"both read it" = "both [read](/ɹˈid/) it"
+"when you read the opposite" = "when you [read](/ɹˈid/) the opposite"
+"that read and write" = "that [read](/ɹˈid/) and write"
+"chromatids separate" = "chromatids [separate](/sˈɛpəɹˌAt/)"
+"species separate from" = "species [separate](/sˈɛpəɹˌAt/) from"
+"that project from" = "that [project](/pɹəʤˈɛkt/) from"
+
 [phonemes]
 "Xist" = "ɪɡzˈɪst"
 "GWAS" = "ʤˈiwɑs"
